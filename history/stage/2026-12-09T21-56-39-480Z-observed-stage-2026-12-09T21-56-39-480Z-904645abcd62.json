@@ -1,0 +1,12 @@
+{
+  "id": "observed-stage-2026-12-09T21:56:39.480Z-904645abcd62",
+  "environment": "stage",
+  "version": "1.351.4",
+  "train": 351,
+  "patch": 4,
+  "tag": "v1.351.4",
+  "commit": "904645abcd622655f99c4acd391e793f2120b471",
+  "sourceUpdatedAt": "2026-12-09T21:56:39.480Z",
+  "observedAt": "2026-12-09T21:56:39.480Z",
+  "evidence": "endpoint-observation"
+}

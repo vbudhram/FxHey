@@ -1,5 +1,17 @@
 [
   {
+    "id": "observed-stage-2026-12-09T17:48:41.482Z-b36820c9562b",
+    "environment": "stage",
+    "version": "1.351.3",
+    "train": 351,
+    "patch": 3,
+    "tag": "v1.351.3",
+    "commit": "b36820c9562b2e1c4c6ab3afd7a52e238cc2b9f9",
+    "sourceUpdatedAt": "2026-12-09T17:48:41.482Z",
+    "observedAt": "2026-12-09T17:48:41.482Z",
+    "evidence": "endpoint-observation"
+  },
+  {
     "id": "observed-stage-2026-12-08T23:01:48.597Z-73c40f7d9d79",
     "environment": "stage",
     "version": "1.351.2",

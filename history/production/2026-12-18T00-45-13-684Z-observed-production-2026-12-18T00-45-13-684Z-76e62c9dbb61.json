@@ -1,0 +1,12 @@
+{
+  "id": "observed-production-2026-12-18T00:45:13.684Z-76e62c9dbb61",
+  "environment": "production",
+  "version": "1.351.7",
+  "train": 351,
+  "patch": 7,
+  "tag": "v1.351.7",
+  "commit": "76e62c9dbb619b1576699f214a47c51104c03c69",
+  "sourceUpdatedAt": "2026-12-18T00:45:13.684Z",
+  "observedAt": "2026-12-18T00:45:13.684Z",
+  "evidence": "endpoint-observation"
+}
